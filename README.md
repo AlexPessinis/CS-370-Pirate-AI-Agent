@@ -1,10 +1,9 @@
-# CS-370-Pirate-AI-Agent
-
-# Project Reflection
+# CS-370-Pirate-AI-Agent Project Reflection
 ## Work Completed on This Project
-
-## Connecting This Project to the Field of Computer Science
-
+In this project, I helped build a deep Q learning agent designed to navigate a maze and reach a treasure. The starter code for this project provided the game environment, the experience replay system, and the basic neural network structure. For me, I mainly focused on completing the Q training algorithm which was started within the notebook. I implemented a high epsilon exploration strategy so the AI could explore all possibilities adequately, added the training loop, and also handled the hyperparameters and AI policy. I also helped to clean up the training structure and added logging for better debugging and policy optimization. The final model learned quickly and consistently reached the treasure using the ideal path.
+## What Computer Scientists Do, and Why it Matters
+Computer scientist are supposed to design systems that solve real world problems using computers. Ideally, they take complex tasks and identify components of this task that can be automated, optimized, or otherwise improved. This matters because so many areas of modern life depend on reliable software and intelligent systems. Everything from navigation to healthcare to finance relies on the kind of problem solving and system design that computer scientists do every day. This project reflects that mindset because it required turning a pathfinding challenge into a working solution, even if only for the pirate AI, it still reflects these topics in a broad sense. 
 ## How I Approach Problems as a Computer Scientist
-
+My approach starts with understanding the problem and the constraints. I should start by looking at what the system needs to accomplish, what information it has available, and what rules shape its behavior. From there, I plan each part individually, and come up with small parts of the solution using this plan, one step at a time. I should test, adjust, and refine until the system behaves the way it I want it to. This project reinforced the value of iteration and experimentation, especially in reinforcement learning where the results improve gradually through repeated trials, tests, and tweaks to the existing AI.
 ## Ethical Responsibilities to the End User and the Organization
+I have a responsibility to design systems that are safe, and transparent so as to not unintentionally harm any users. AIs can have very unpredictable behavior if they aren't trained and tested correctly. It's important that these unpredictable behaviors are spotted and fixed before the product is shipped to the end user. I should also write code that is maintainable in the events of larger projects or debugging. More broadly, any system that interacts with people should protect their privacy, avoid harmful bias, and operate in a way that benefits the user rather than causing harm.
